@@ -1,0 +1,52 @@
+[
+  {
+    "id": "gtk-01",
+    "nama": "H. Ahmad Fauzi, S.T., M.Pd.",
+    "statusId": "NUPTK",
+    "nomorId": "4452759661200012",
+    "kategori": "Guru",
+    "jabatan": ["Kepala Sekolah", "Guru Produktif Migas"],
+    "mapel": ["Manajemen K3LL Migas"],
+    "foto": "https://placehold.co/300x300/0F172A/FFFFFF?text=AF"
+  },
+  {
+    "id": "gtk-02",
+    "nama": "Ir. Budi Santoso",
+    "statusId": "GTY",
+    "nomorId": "GTY-2018-014",
+    "kategori": "Guru",
+    "jabatan": ["Ketua Jurusan BOR", "Pembina TeFa"],
+    "mapel": ["Teknik Pemboran", "Fluida Pemboran"],
+    "foto": "https://placehold.co/300x300/1D4ED8/FFFFFF?text=BS"
+  },
+  {
+    "id": "gtk-03",
+    "nama": "Siti Rahmawati, S.T.",
+    "statusId": "NUPTK",
+    "nomorId": "8834764665300043",
+    "kategori": "Guru",
+    "jabatan": ["Ketua Jurusan PRD", "Wali Kelas XII"],
+    "mapel": ["Teknik Produksi Migas", "Instrumentasi Proses"],
+    "foto": "https://placehold.co/300x300/047857/FFFFFF?text=SR"
+  },
+  {
+    "id": "gtk-04",
+    "nama": "Dedi Kurniawan, S.Pd.",
+    "statusId": "GTT",
+    "nomorId": "GTT-2021-008",
+    "kategori": "Guru",
+    "jabatan": ["Pembina Ekstrakurikuler", "Koordinator BKK"],
+    "mapel": ["Matematika Terapan", "Projek IPAS"],
+    "foto": "https://placehold.co/300x300/B45309/FFFFFF?text=DK"
+  },
+  {
+    "id": "gtk-05",
+    "nama": "Rina Marlina, S.E.",
+    "statusId": "GTY",
+    "nomorId": "GTY-2019-022",
+    "kategori": "Staff TU",
+    "jabatan": ["Kepala Tata Usaha", "Operator PPDB"],
+    "mapel": [],
+    "foto": "https://placehold.co/300x300/334155/FFFFFF?text=RM"
+  }
+]

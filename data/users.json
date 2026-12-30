@@ -1,0 +1,22 @@
+[
+  {
+    "id": "usr-01",
+    "username": "superadmin",
+    "nama": "Administrator Utama",
+    "role": "super_admin",
+    "salt": "smc_salt_2026_alpha",
+    "passwordHash": "8f3c6a9d0b1e2c4f5a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f",
+    "aktif": true,
+    "createdAt": "2026-12-01T08:00:00Z"
+  },
+  {
+    "id": "usr-02",
+    "username": "operator",
+    "nama": "Operator Sekolah",
+    "role": "admin",
+    "salt": "smc_salt_2026_beta",
+    "passwordHash": "1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b",
+    "aktif": true,
+    "createdAt": "2026-12-01T08:05:00Z"
+  }
+]

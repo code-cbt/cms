@@ -1,0 +1,45 @@
+{
+  "agenda": [
+    { "id": "ag-1", "judul": "Uji Sertifikasi K3 Migas Dasar", "tanggal": "2027-01-05", "lokasi": "Lab K3 Terpadu" },
+    { "id": "ag-2", "judul": "Awal Semester Genap 2026/2027", "tanggal": "2027-01-11", "lokasi": "Kampus Cibinong" },
+    { "id": "ag-3", "judul": "Tes Wawancara PPDB Gelombang 1", "tanggal": "2027-01-23", "lokasi": "Ruang Panitia PPDB" }
+  ],
+  "prestasi": [
+    { "id": "pr-1", "judul": "Juara 1 Inovasi Energi Terbarukan", "tingkat": "Provinsi Jawa Barat", "tahun": "2026" },
+    { "id": "pr-2", "judul": "Juara 2 Simulasi K3 Industri", "tingkat": "Nasional", "tahun": "2026" },
+    { "id": "pr-3", "judul": "Harapan 1 LKS Bidang Teknik", "tingkat": "Kabupaten Bogor", "tahun": "2026" }
+  ],
+  "ekskul": [
+    { "id": "ek-1", "nama": "Pramuka Taruna Energi", "pembina": "Dedi Kurniawan, S.Pd.", "jadwal": "Sabtu, 08.00 WIB" },
+    { "id": "ek-2", "nama": "Paskibra", "pembina": "Ir. Budi Santoso", "jadwal": "Jumat, 15.30 WIB" },
+    { "id": "ek-3", "nama": "PMR & Relawan K3", "pembina": "Siti Rahmawati, S.T.", "jadwal": "Kamis, 15.30 WIB" }
+  ],
+  "osis": [
+    { "id": "os-1", "jabatan": "Ketua OSIS", "nama": "M. Rizky Pratama", "kelas": "XI BOR" },
+    { "id": "os-2", "jabatan": "Wakil Ketua", "nama": "Alya Nabila Putri", "kelas": "XI PRD" },
+    { "id": "os-3", "jabatan": "Sekretaris", "nama": "Fajar Hidayat", "kelas": "XI BOR" }
+  ],
+  "mitra": [
+    { "id": "mt-1", "nama": "PT Energi Nusantara Sejahtera", "sektor": "Hulu Migas & Pemboran" },
+    { "id": "mt-2", "nama": "PT Gas Alam Mandiri", "sektor": "Distribusi & Produksi Gas" },
+    { "id": "mt-3", "nama": "LSP K3 Migas Indonesia", "sektor": "Sertifikasi Kompetensi" }
+  ],
+  "fasilitas": [
+    { "id": "fs-1", "nama": "Lab Simulator Pemboran", "kapasitas": "36 Siswa" },
+    { "id": "fs-2", "nama": "Lab Produksi & Separator", "kapasitas": "36 Siswa" },
+    { "id": "fs-3", "nama": "Bengkel K3 & Perpipaan", "kapasitas": "40 Siswa" }
+  ],
+  "dokumen": [
+    { "id": "dc-1", "judul": "Brosur PPDB 2026/2027", "kategori": "PPDB", "url": "https://www.smkmigascibinong.sch.id/" },
+    { "id": "dc-2", "judul": "Kalender Akademik 2026/2027", "kategori": "Akademik", "url": "https://www.smkmigascibinong.sch.id/" }
+  ],
+  "faq": [
+    { "id": "fq-1", "tanya": "Apakah pendaftaran PPDB wajib mengunggah berkas?", "jawab": "Tidak. Pendaftaran online cukup mengisi data inti, lalu cetak slip A4 untuk dibawa saat verifikasi." },
+    { "id": "fq-2", "tanya": "Apa saja jurusan yang tersedia?", "jawab": "Tersedia Teknik Pemboran Migas (BOR) dan Teknik Produksi Migas (PRD)." }
+  ],
+  "mapel": [
+    { "id": "mp-1", "kode": "BOR-01", "nama": "Teknik Pemboran", "guru": "Ir. Budi Santoso" },
+    { "id": "mp-2", "kode": "PRD-01", "nama": "Teknik Produksi Migas", "guru": "Siti Rahmawati, S.T." },
+    { "id": "mp-3", "kode": "K3-01", "nama": "Manajemen K3LL Migas", "guru": "H. Ahmad Fauzi, S.T., M.Pd." }
+  ]
+}

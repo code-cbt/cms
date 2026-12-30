@@ -1,0 +1,66 @@
+[
+  {
+    "id": "ann-01",
+    "judul": "Pendaftaran PPDB Gelombang 1 Tahun Ajaran 2026/2027 telah dibuka secara daring tanpa unggah berkas fisik.",
+    "tanggal": "2026-12-29",
+    "kategori": "PPDB",
+    "isi": "Calon peserta didik dapat langsung mengisi formulir cepat pada menu PPDB dan mencetak slip registrasi ukuran A4.",
+    "aktif": true
+  },
+  {
+    "id": "ann-02",
+    "judul": "Jadwal Uji Sertifikasi K3 Migas Dasar bagi siswa kelas XII dilaksanakan pada 5–9 Januari 2027 di Lab Utama.",
+    "tanggal": "2026-12-28",
+    "kategori": "Sertifikasi",
+    "isi": "Seluruh peserta wajib menggunakan pakaian praktik lengkap (wearpack, sepatu safety, dan helm proyek).",
+    "aktif": true
+  },
+  {
+    "id": "ann-03",
+    "judul": "Kunjungan Industri Jurusan Teknik Pemboran & Produksi Migas semester genap dibuka pendaftarannya di ruang BKK.",
+    "tanggal": "2026-12-27",
+    "kategori": "Industri",
+    "isi": "Pendaftaran kolektif melalui wali kelas masing-masing paling lambat Jumat pukul 14.00 WIB.",
+    "aktif": true
+  },
+  {
+    "id": "ann-04",
+    "judul": "Layanan administrasi Tata Usaha dan verifikasi berkas PPDB tetap buka selama masa libur akhir tahun (08.00–13.00 WIB).",
+    "tanggal": "2026-12-26",
+    "kategori": "Layanan",
+    "isi": "Orang tua/wali dapat langsung mengunjungi kampus SMK Migas Cibinong di Jl. Raya Karadenan No. 2.",
+    "aktif": true
+  },
+  {
+    "id": "ann-05",
+    "judul": "Workshop Energi Baru Terbarukan (EBT) bersama praktisi migas nasional terbuka untuk seluruh siswa kelas XI.",
+    "tanggal": "2026-12-25",
+    "kategori": "Akademik",
+    "isi": "Kegiatan bertempat di Aula Terpadu pukul 08.30 WIB dengan sertifikat kehadiran resmi.",
+    "aktif": true
+  },
+  {
+    "id": "ann-06",
+    "judul": "Pelaksanaan Penilaian Akhir Semester (PAS) Ganjil 2026/2027 telah selesai dilaksanakan dengan tertib.",
+    "tanggal": "2026-12-10",
+    "kategori": "Akademik",
+    "isi": "Arsip pengumuman PAS Ganjil.",
+    "aktif": true
+  },
+  {
+    "id": "ann-07",
+    "judul": "Rapat Koordinasi Komite Sekolah & Yayasan Birrul Hajj PD-IPHI Kab. Bogor bulan November.",
+    "tanggal": "2026-11-22",
+    "kategori": "Umum",
+    "isi": "Arsip rapat koordinasi.",
+    "aktif": true
+  },
+  {
+    "id": "ann-08",
+    "judul": "Peringatan Hari Pahlawan dan Apel Akbar Taruna Energi SMK Migas Cibinong.",
+    "tanggal": "2026-11-10",
+    "kategori": "Kegiatan",
+    "isi": "Arsip kegiatan upacara.",
+    "aktif": true
+  }
+]

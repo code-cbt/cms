@@ -1,0 +1,69 @@
+{
+  "identitas": {
+    "namaSekolah": "SMK Migas Cibinong",
+    "namaResmi": "SMKS Migas Cibinong",
+    "yayasan": "Yayasan Birrul Hajj PD-IPHI Kab. Bogor",
+    "status": "Swasta",
+    "tagline": "Renewable Spirit Of Energy",
+    "npsn": "69759190",
+    "alamat": "Jl. Raya Karadenan, Komplek Pendidikan Terpadu No. 2, Karadenan, Kec. Cibinong, Kab. Bogor, Jawa Barat 16913",
+    "telepon": "(021) 44625217",
+    "email": "info@smkmigascibinong.org",
+    "website": "https://www.smkmigascibinong.sch.id/",
+    "jamLayanan": "Senin – Jumat: 07.00 – 15.30 WIB | Sabtu: 08.00 – 12.00 WIB",
+    "logoUrl": "https://placehold.co/160x160/0F172A/FFFFFF?text=MIGAS",
+    "faviconUrl": "https://placehold.co/64x64/1D4ED8/FFFFFF?text=M",
+    "tahunBerdiri": "2012",
+    "akreditasi": "A"
+  },
+  "hero": {
+    "badge": "PPDB 2026/2027 DIBUKA",
+    "headline": "Renewable Spirit Of Energy",
+    "subheadline": "Mencetak tenaga teknis vokasi sektor minyak, gas, dan energi baru terbarukan yang kompeten, disiplin, serta siap bersertifikasi K3 industri global.",
+    "imageUrl": "https://placehold.co/960x540/0F172A/E2E8F0?text=Kampus+SMK+Migas+Cibinong",
+    "ctaPrimaryText": "Daftar PPDB Online",
+    "ctaPrimaryLink": "#/ppdb",
+    "ctaSecondaryText": "Jelajahi Jurusan",
+    "ctaSecondaryLink": "#/jurusan"
+  },
+  "statistik": {
+    "pendidikTendik": 42,
+    "pesertaDidikAktif": 860,
+    "mitraIndustri": 28
+  },
+  "profil": {
+    "sejarah": "SMK Migas Cibinong (SMKS Migas Cibinong) didirikan di bawah naungan Yayasan Birrul Hajj PD-IPHI Kab. Bogor sebagai wujud komitmen mencetak sumber daya manusia terampil di bidang energi, minyak, dan gas bumi di wilayah Bogor dan Jawa Barat. Berbekal kurikulum link-and-match industri, sekolah ini terus bertransformasi mengusung semangat Renewable Spirit Of Energy.",
+    "visi": "Menjadi sekolah menengah kejuruan unggulan di bidang energi, minyak, dan gas bumi yang berakhlak mulia, berdaya saing global, serta berwawasan lingkungan.",
+    "misi": [
+      "Menyelenggarakan pendidikan vokasi migas berbasis kompetensi dan Teaching Factory (TeFa).",
+      "Membekali peserta didik dengan sertifikasi keahlian teknis dan standar K3 Migas.",
+      "Memperluas kemitraan strategis dengan dunia usaha dan dunia industri (DUDI) sektor energi.",
+      "Menumbuhkan karakter disiplin, religius, dan kepedulian terhadap energi berkelanjutan."
+    ],
+    "sambutanKepsek": "Selamat datang di portal resmi SMK Migas Cibinong. Kami berkomitmen mengantarkan setiap peserta didik menuju karier profesional di industri energi dan teknologi masa depan dengan bekal ilmu, keterampilan, dan integritas."
+  },
+  "seo": {
+    "metaTitle": "SMK Migas Cibinong — Renewable Spirit Of Energy",
+    "metaDescription": "Portal resmi SMKS Migas Cibinong, Yayasan Birrul Hajj PD-IPHI Kab. Bogor. Pendidikan vokasi Teknik Pemboran Migas & Teknik Produksi Migas.",
+    "metaKeywords": "SMK Migas Cibinong, SMKS Migas Cibinong, Teknik Pemboran Migas, Teknik Produksi Migas, PPDB Cibinong, NPSN 69759190",
+    "blogspotUrl": "https://www.smkmigascibinong.sch.id/"
+  },
+  "navigasi": [
+    { "id": "nav-1", "label": "Beranda", "href": "#/beranda", "aktif": true },
+    { "id": "nav-2", "label": "Profil", "href": "#/profil", "aktif": true },
+    { "id": "nav-3", "label": "Jurusan", "href": "#/jurusan", "aktif": true },
+    { "id": "nav-4", "label": "GTK", "href": "#/gtk", "aktif": true },
+    { "id": "nav-5", "label": "Berita", "href": "#/berita", "aktif": true },
+    { "id": "nav-6", "label": "Galeri", "href": "#/galeri", "aktif": true },
+    { "id": "nav-7", "label": "PPDB", "href": "#/ppdb", "aktif": true },
+    { "id": "nav-8", "label": "Kontak", "href": "#/kontak", "aktif": true }
+  ],
+  "pembuatCms": {
+    "namaSistem": "Sakoola CMS V.1.0",
+    "pengembang": "Tim Arsitek Sakoola Digital Indonesia",
+    "email": "developer@sakoolacms.id",
+    "website": "https://www.smkmigascibinong.sch.id/#/pembuat",
+    "arsitektur": "Blogger XML + Vanilla ES6+ SPA + GitHub CMS + Google Apps Script + Cloudflare Worker RBAC",
+    "lisensi": "Lisensi Resmi Penggunaan Satuan Pendidikan — SMK Migas Cibinong"
+  }
+}

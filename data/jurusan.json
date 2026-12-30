@@ -1,0 +1,52 @@
+[
+  {
+    "id": "jur-bor",
+    "kode": "BOR",
+    "nama": "Teknik Pemboran Migas",
+    "bidang": "Energi & Pertambangan",
+    "ringkasan": "Mempelajari operasi rig pemboran darat dan lepas pantai, fluida pemboran, pengendalian sumur, serta standar K3 migas.",
+    "kurikulum": [
+      "Dasar Teknik Pemboran & Peralatan Rig",
+      "Fluida Pemboran & Penyemenan Sumur",
+      "Pengendalian Tekanan Sumur (Well Control)",
+      "Keselamatan, Kesehatan Kerja & Lindungan Lingkungan (K3LL)"
+    ],
+    "fasilitas": [
+      "Simulator Pemboran Interaktif",
+      "Workshop Peralatan Mekanik & Rig",
+      "Laboratorium Uji Lumpur Pemboran"
+    ],
+    "prospekKerja": [
+      "Operator Rig / Roustabout & Roughneck",
+      "Teknisi Fluida Pemboran",
+      "Crew K3 & Keselamatan Area Kerja",
+      "Teknisi Perawatan Alat Berat Industri"
+    ],
+    "gambar": "https://placehold.co/640x360/0F172A/FFFFFF?text=BOR+Teknik+Pemboran+Migas"
+  },
+  {
+    "id": "jur-prd",
+    "kode": "PRD",
+    "nama": "Teknik Produksi Migas / Teknik Produksi Minyak dan Gas",
+    "bidang": "Energi & Pertambangan",
+    "ringkasan": "Fokus pada pengoperasian fasilitas produksi permukaan, pemisahan minyak-gas-air, sistem perpipaan, dan instrumentasi proses.",
+    "kurikulum": [
+      "Operasi Fasilitas Produksi Permukaan",
+      "Sistem Perpipaan, Valve & Pompa Industri",
+      "Instrumentasi & Kontrol Proses Migas",
+      "Pengujian Kualitas Minyak, Gas & K3LL"
+    ],
+    "fasilitas": [
+      "Laboratorium Simulasi Produksi & Separator",
+      "Workshop Perpipaan & Pengelasan Dasar",
+      "Lab Instrumentasi & Kendali Proses"
+    ],
+    "prospekKerja": [
+      "Operator Produksi Minyak & Gas",
+      "Teknisi Fasilitas Permukaan & Perpipaan",
+      "Inspector K3 & Pengendalian Mutu",
+      "Operator Plant Energi & Petrokimia"
+    ],
+    "gambar": "https://placehold.co/640x360/1D4ED8/FFFFFF?text=PRD+Teknik+Produksi+Migas"
+  }
+]
